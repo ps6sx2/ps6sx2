@@ -1,0 +1,8 @@
+{
+  "core": "ps6sx2-ps2-ee",
+  "host_title": "Grand Theft Auto VI",
+  "target_surface": "JoySystem_TV_RenderTexture",
+  "guest_resolution": "640x448",
+  "audio_passthrough": true,
+  "memcard_path": "memcards/mcd0_8mb.ps2"
+}

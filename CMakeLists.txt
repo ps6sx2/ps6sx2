@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.20)
+project(ps6sx2_cfg LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(ps6sx2-cfg src/main.cpp src/shelf_index.cpp)
+target_include_directories(ps6sx2-cfg PRIVATE include)
